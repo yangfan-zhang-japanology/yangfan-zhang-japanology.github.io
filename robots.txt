@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yangfan-zhang-japanology.github.io/sitemap.xml
